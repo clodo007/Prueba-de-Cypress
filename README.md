@@ -18,7 +18,7 @@ Este repositório contém a automação solicitada no processo seletivo para QA 
 - UI pública → `https://demoqa.com/books`
 
 ## ☝️ Perguntas relevantes para el PO:
-1. No esta dicho en ningun lado, pero los caracteres de la busca son Case-sensitive?
+1. Me imagino que no, pero los caracteres de la busca son Case-sensitive?
 2. La pagina contiene algun componiente de carrusel, o es scroll infinito?
 3. Las credenciales para entrar en la api, fueron verificadas? intente entrar con ellas pero no lo pude
 4. Qual es el objetivo final deste Search? encontrar autores? livros favoritos? guardar informacion?
