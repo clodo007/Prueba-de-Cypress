@@ -17,8 +17,14 @@ Este repositório contém a automação solicitada no processo seletivo para QA 
 - API pública → `https://demoqa.com/swagger/#/BookStore`
 - UI pública → `https://demoqa.com/books`
 
-## 📋 Casos de Prueba – Búsqueda de Libros (T1 a T3)
+## ☝️ Perguntas relevantes para el PO:
+1. No esta dicho en ningun lado, pero los caracteres de la busca son Case-sensitive?
+2. La pagina contiene algun componiente de carrusel, o es scroll infinito?
+3. Las credenciales para entrar en la api, fueron verificadas? intente entrar con ellas pero no lo pude
+4. Qual es el objetivo final deste Search? encontrar autores? livros favoritos? guardar informacion?
+5. El criterio de acpetacion 2 parece haber sido comprobado, pero que pasa si no hay resultados de busca? deberia aparecer alguna cosa??
 
+## 📋 Casos de Prueba – Búsqueda de Libros (T1 a T3)
 ### 🔍 TC-001 – Búsqueda de libro por título
 **US:** US-19667  
 **Criticidad:** Alta  
