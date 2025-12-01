@@ -22,7 +22,7 @@ Este repositório contém a automação solicitada no processo seletivo para QA 
 2. La pagina contiene algun componiente de carrusel, o es scroll infinito?
 3. Las credenciales para entrar en la api, fueron verificadas? intente entrar con ellas pero no lo pude
 4. Qual es el objetivo final deste Search? encontrar autores? livros favoritos? guardar informacion?
-5. El criterio de acpetacion 2 parece haber sido comprobado, pero que pasa si no hay resultados de busca? deberia aparecer alguna cosa??
+5. El criterio de acpetacion 2 parece haber sido comprobado, pero cuando no hay resultados de busca aparece "No Rows Found", no seria mejor si hubiera una mensaje mas clara y menos tecnica para el usuario??
 
 ## 📋 Casos de Prueba – Búsqueda de Libros (T1 a T3)
 ### 🔍 TC-001 – Búsqueda de libro por título
