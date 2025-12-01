@@ -75,7 +75,7 @@ Los libros publicados por **O'Reilly Media** deben aparecer en la lista, de form
 **Resultado Esperado:**  
 Los libros deben aparecer ordenados alfabéticamente por **título**.
 
-**Estado:** ⏳ No realizado  
+**Estado:** ✔️ OK  
 ---
 
 ### 🔍 TC-005 – Filtrar autores en orden alfabético por Autor
@@ -89,7 +89,7 @@ Los libros deben aparecer ordenados alfabéticamente por **título**.
 **Resultado Esperado:**  
 Los libros deben ordenarse alfabéticamente según el **nombre del autor**.
 
-**Estado:** ⏳ No realizado  
+**Estado:** ✔️ OK
 ---
 
 ### 🔍 TC-006 – Filtrar editoriales en orden alfabético por Editorial
@@ -103,7 +103,7 @@ Los libros deben ordenarse alfabéticamente según el **nombre del autor**.
 **Resultado Esperado:**  
 Los libros deben ordenarse alfabéticamente según el **nombre del publicador/editorial**.
 
-**Estado:** ⏳ No realizado  
+**Estado:** ✔️ OK  
 ---
 
 ### 🔍 TC-007 – Acceder al formulario de Login
@@ -118,7 +118,7 @@ Los libros deben ordenarse alfabéticamente según el **nombre del publicador/ed
 **Resultado Esperado:**  
 Debe aparecer un **formulario de inicio de sesión** para el usuario.
 
-**Estado:** ⏳ No realizado  
+**Estado:** ✔️ OK
 ---
 
 ### 🔢 TC-008 – Digitar un número de páginas mayor que el límite permitido
